@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <script>
+    // Al recargar, la página arranca siempre arriba (con la animación desde el principio).
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    if (!location.hash) window.scrollTo(0, 0);
+    window.addEventListener("pagehide", function () { window.scrollTo(0, 0); });
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>chipaadicto · Chipá casero en Bahía Blanca</title>
+  <meta name="description" content="Chipá y chipalitos caseros en Bahía Blanca. ½ kg a $14.000 y 1 kg a $24.000. Envío a domicilio o retiro. Pedí por WhatsApp.">
+  <meta name="theme-color" content="#F28C1B">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="chipaadicto">
+  <meta property="og:title" content="chipaadicto · Chipá casero en Bahía Blanca">
+  <meta property="og:description" content="Chipá y chipalitos por kilo. Envío a domicilio o retiro. Pedí por WhatsApp.">
+  <meta property="og:image" content="https://chipaadicto.costanzovalentino09.workers.dev/img/marca/logo-cuadrado.jpg">
+  <meta property="og:image:width" content="1254">
+  <meta property="og:image:height" content="1254">
+  <meta property="og:image:alt" content="Sello de chipaadicto: tres chipás y la frase Hechos con amor">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="img/marca/favicon-48.png" type="image/png" sizes="48x48">
+  <link rel="apple-touch-icon" href="img/marca/icono-180.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/estilos.css?v=20261028b">
+
+  <script type="application/ld+json" id="datos-estructurados">
+  {
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "chipaadicto",
+    "slogan": "Hechos con amor",
+    "description": "Chipá y chipalitos caseros en Bahía Blanca. Envío a domicilio o retiro.",
+    "image": "img/marca/logo-cuadrado.jpg",
+    "logo": "img/marca/icono-512.png",
+    "telephone": "+5492915769686",
+    "priceRange": "$14.000 - $24.000",
+    "paymentAccepted": "Efectivo, Transferencia",
+    "currenciesAccepted": "ARS",
+    "address": { "@type": "PostalAddress", "addressLocality": "Bahía Blanca", "addressRegion": "Buenos Aires", "addressCountry": "AR" },
+    "areaServed": { "@type": "City", "name": "Bahía Blanca" },
+    "sameAs": ["https://instagram.com/chipaadicto.bb"],
+    "makesOffer": [
+      { "@type": "Offer", "price": "14000", "priceCurrency": "ARS", "itemOffered": { "@type": "Product", "name": "Chipá ½ kg" } },
+      { "@type": "Offer", "price": "24000", "priceCurrency": "ARS", "itemOffered": { "@type": "Product", "name": "Chipá 1 kg" } },
+      { "@type": "Offer", "price": "14000", "priceCurrency": "ARS", "itemOffered": { "@type": "Product", "name": "Chipalitos ½ kg" } },
+      { "@type": "Offer", "price": "24000", "priceCurrency": "ARS", "itemOffered": { "@type": "Product", "name": "Chipalitos 1 kg" } }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Dibujos e íconos (se usan con <use href="#...">) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <!-- Un chipá, en tres capas: base, puntitos (se giran para que cada uno sea distinto) y brillo.
+           Centro en 0,0; mide 128 de ancho y 108 de alto. -->
+      <!-- Sombra suave alrededor de cada chipá, para que se note cuál está adelante -->
+      <filter id="sombra-chipa" x="-20%" y="-20%" width="140%" height="145%">
+        <feDropShadow dx="0" dy="3" stdDeviation="4.5" flood-color="#632410" flood-opacity=".5"/>
+      </filter>
+      <!-- La forma, copiada del chipá del logo: redondo pero aplastadito -->
+      <clipPath id="bola-clip"><path d="M-64 4C-64-34-34-56 0-56C34-56 64-34 64 4C64 34 38 52 0 52C-38 52-64 34-64 4Z"/></clipPath>
+      <g id="bola-base">
+        <path d="M-64 4C-64-34-34-56 0-56C34-56 64-34 64 4C64 34 38 52 0 52C-38 52-64 34-64 4Z" fill="#E9A23B"/>
+        <path d="M-58 0C-58-30-32-49-2-49C28-49 54-30 54 0C54 26 32 40-2 40C-34 40-58 26-58 0Z" fill="#F6CF74"/>
+      </g>
+      <!-- Las manchas de queso tostado, como en el logo: naranja con el centro más oscuro -->
+      <g id="bola-puntos">
+        <g transform="scale(1.25)">
+        <g fill="#E58A2C">
+          <path d="M-30 -14c6-5 15-2 15 5s-9 10-15 7-6-8 0-12Z"/>
+          <path d="M14 -34c5-3 12 0 11 5s-8 7-12 4-3-6 1-9Z"/>
+          <path d="M22 8c6-4 15 0 14 6s-10 9-15 5-4-8 1-11Z"/>
+          <path d="M-12 22c4-3 10 0 9 4s-6 6-9 4-3-5 0-8Z"/>
+          <path d="M-46 4c3-3 8-1 8 3s-5 6-8 4-3-5 0-7Z"/>
+          <path d="M40 -18c3-2 8 0 7 4s-5 5-8 3-2-5 1-7Z"/>
+          <path d="M-6 -30c3-2 7 0 6 3s-4 4-6 3-3-4 0-6Z"/>
+        </g>
+        <g fill="#A4501A">
+          <circle cx="-23" cy="-9" r="3.2"/>
+          <circle cx="19" cy="-30" r="2.6"/>
+          <circle cx="29" cy="13" r="3.2"/>
+          <circle cx="-7" cy="25" r="2.2"/>
+          <circle cx="-42" cy="8" r="2"/>
+          <circle cx="44" cy="-14" r="2"/>
+          <circle cx="4" cy="-8" r="1.8"/>
+          <circle cx="-30" cy="30" r="1.8"/>
+        </g>
+        </g>
+      </g>
+      <!-- Para la sección "preparación": el mismo chipá pero crudo (pálido) y un borde más grueso para verlo chico -->
+      <g id="bola-cruda">
+        <path d="M-64 4C-64-34-34-56 0-56C34-56 64-34 64 4C64 34 38 52 0 52C-38 52-64 34-64 4Z" fill="#F7E6C4"/>
+        <path d="M-58 0C-58-30-32-49-2-49C28-49 54-30 54 0C54 26 32 40-2 40C-34 40-58 26-58 0Z" fill="#FFF6E6"/>
+      </g>
+      <g id="bola-borde">
+        <path d="M-44 -16a46 40 0 0 1 24-26" fill="none" stroke="#FFF6E6" stroke-width="8" stroke-linecap="round" opacity=".7"/>
+        <path d="M-64 4C-64-34-34-56 0-56C34-56 64-34 64 4C64 34 38 52 0 52C-38 52-64 34-64 4Z" fill="none" stroke="#632410" stroke-width="12" stroke-linejoin="round"/>
+      </g>
+      <g id="bola-luz">
+        <path d="M-44 -16a46 40 0 0 1 24-26" fill="none" stroke="#FFF6E6" stroke-width="6" stroke-linecap="round" opacity=".7"/>
+        <path d="M-64 4C-64-34-34-56 0-56C34-56 64-34 64 4C64 34 38 52 0 52C-38 52-64 34-64 4Z" fill="none" stroke="#632410" stroke-width="5.5" stroke-linejoin="round"/>
+      </g>
+    </defs>
+    <symbol id="i-copo" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 12V2.5M9.4 4.1 12 6.7l2.6-2.6"/>
+      <path transform="rotate(60 12 12)" d="M12 12V2.5M9.4 4.1 12 6.7l2.6-2.6"/>
+      <path transform="rotate(120 12 12)" d="M12 12V2.5M9.4 4.1 12 6.7l2.6-2.6"/>
+      <path transform="rotate(180 12 12)" d="M12 12V2.5M9.4 4.1 12 6.7l2.6-2.6"/>
+      <path transform="rotate(240 12 12)" d="M12 12V2.5M9.4 4.1 12 6.7l2.6-2.6"/>
+      <path transform="rotate(300 12 12)" d="M12 12V2.5M9.4 4.1 12 6.7l2.6-2.6"/>
+    </g></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></g></symbol>
+    <symbol id="i-bolsa" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 12a1.5 1.5 0 0 1-1.5 1.4h-9A1.5 1.5 0 0 1 6 20Z"/><path d="M9 11V7a3 3 0 0 1 6 0v4"/></g></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-izq" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-der" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-menos" viewBox="0 0 24 24"><path d="M6 12h12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+    <symbol id="i-mas" viewBox="0 0 24 24"><path d="M6 12h12M12 6v12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+
+    <!-- Ingredientes -->
+    <symbol id="i-mandioca" viewBox="0 0 64 64">
+      <g stroke="#632410" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M8 55c3-11 18-29 34-38l9 9C42 42 22 54 8 55Z" fill="#632410"/>
+        <path d="M18 46l5-3M27 37l4-1M34 30l3-4" fill="none" stroke="#F4B42C" stroke-width="2.5"/>
+        <ellipse cx="47" cy="21" rx="6.5" ry="9" transform="rotate(45 47 21)" fill="#FFF6E6"/>
+        <circle cx="47" cy="21" r="2.6" fill="#F4B42C" stroke="none"/>
+      </g>
+    </symbol>
+    <symbol id="i-huevo" viewBox="0 0 64 64">
+      <path d="M32 7c11 0 20 19 20 32 0 11-9 18-20 18s-20-7-20-18C12 26 21 7 32 7Z" fill="#FFF6E6" stroke="#632410" stroke-width="3"/>
+      <path d="M21 34c0-8 4-15 8-18" fill="none" stroke="#F4B42C" stroke-width="4" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-sardo" viewBox="0 0 64 64">
+      <g stroke="#632410" stroke-width="3" stroke-linejoin="round">
+        <path d="M6 30 46 14l12 12Z" fill="#F4B42C"/>
+        <path d="M6 30h52v18H6Z" fill="#F28C1B"/>
+        <path d="M58 26v22" fill="none" stroke-width="7"/>
+        <circle cx="20" cy="39" r="1.6" fill="#632410" stroke="none"/>
+        <circle cx="33" cy="42" r="1.6" fill="#632410" stroke="none"/>
+        <circle cx="44" cy="37" r="1.6" fill="#632410" stroke="none"/>
+      </g>
+    </symbol>
+    <symbol id="i-pategras" viewBox="0 0 64 64">
+      <g stroke="#632410" stroke-width="3" stroke-linejoin="round">
+        <path d="M8 24 20 13h36L44 24Z" fill="#FFF6E6"/>
+        <path d="M44 24 56 13v28L44 52Z" fill="#F28C1B"/>
+        <path d="M8 24h36v28H8Z" fill="#F4B42C"/>
+        <g fill="#F28C1B" stroke="none"><circle cx="18" cy="33" r="3.2"/><circle cx="31" cy="40" r="4"/><circle cx="20" cy="45" r="2.2"/><circle cx="37" cy="30" r="2"/></g>
+      </g>
+    </symbol>
+  </svg>
+
+  <a class="saltar" href="#pedir">Ir directo a pedir</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <div class="nav__in">
+      <a class="nav__marca" href="#inicio" aria-label="chipaadicto, volver arriba">
+        <img class="nav__sello" src="img/marca/logo.webp" alt="" width="42" height="42">
+        <span class="wordmark" aria-hidden="true"><span class="wordmark__a">chipa</span><span class="wordmark__b">adicto</span></span>
+      </a>
+      <nav class="nav__links" aria-label="Secciones">
+        <a href="#chipa">Chipá</a>
+        <a href="#precios">Precios</a>
+        <a href="#pedir">Pedí</a>
+      </nav>
+      <a class="btn btn--marron btn--chico" href="#chipa">Pedir</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+      <div class="hero__in">
+        <div class="hero__texto">
+          <h1 class="titulo titulo--hero" id="hero-titulo" data-titulo="heroTitulo"><mark>chipá</mark> hechos con amor.</h1>
+          <p class="hero__bajada" data-texto="heroBajada">Chipá y chipalitos.</p>
+          <p class="hero__frio"><a class="chip-precio chip-frio" href="#preparacion"><svg aria-hidden="true"><use href="#i-copo"/></svg><span data-texto="heroCongelados">Vienen congelados · 15 min al horno y listo</span></a></p>
+          <div class="hero__acciones">
+            <a class="btn btn--marron btn--grande" href="#chipa">Pedir</a>
+            <p class="chip-precio">Desde <b data-desde>$14.000</b> el ½&nbsp;kg</p>
+          </div>
+        </div>
+
+        <div class="hero__dibujo">
+          <img class="hero__foto" alt="" hidden>
+          <svg class="chipas" viewBox="0 0 520 440" role="img" aria-labelledby="chipas-titulo">
+            <title id="chipas-titulo">Tres chipás de verdad apilados, con vapor, al lado de una bolsa de papel con el logo</title>
+            <!-- sombra en el piso -->
+            <ellipse cx="172" cy="415" rx="160" ry="12" fill="#632410" opacity=".16"/>
+            <ellipse cx="432" cy="415" rx="80" ry="10" fill="#632410" opacity=".16"/>
+
+            <!-- bolsa: la parte de atrás (la boca) -->
+            <path class="bolsa__boca" d="M366 232h132l-4 30H370Z" fill="#632410"/>
+
+            <!-- vapor -->
+            <g class="vapor" transform="translate(0 34)" fill="none" stroke="#FFF6E6" stroke-width="6" stroke-linecap="round" opacity=".9">
+              <path d="M142 116c-10-12 10-22 0-34s10-22 0-34"/>
+              <path d="M172 106c-10-12 10-22 0-34s10-22 0-34"/>
+              <path d="M202 116c-10-12 10-22 0-34s10-22 0-34"/>
+            </g>
+
+            <!-- chipás (de atrás para adelante) -->
+            <g transform="translate(172 226)"><g class="bola-in"><g class="bola" data-bola="0"><g transform="rotate(-6)"><image filter="url(#sombra-chipa)" href="img/chipa-foto.webp" x="-82" y="-90" width="164" height="156"/></g></g></g></g>
+            <g transform="translate(248 350)"><g class="bola-in"><g class="bola" data-bola="1"><g transform="scale(-1 1) rotate(4)"><image filter="url(#sombra-chipa)" href="img/chipa-foto.webp" x="-82" y="-90" width="164" height="156"/></g></g></g></g>
+            <g transform="translate(96 350)"><g class="bola-in"><g class="bola" data-bola="2"><image filter="url(#sombra-chipa)" href="img/chipa-foto.webp" x="-82" y="-90" width="164" height="156"/></g></g></g>
+
+            <!-- bolsa: el frente -->
+            <g class="bolsa__frente">
+              <path d="M362 252h140l-9 162H371Z" fill="#FFF6E6" stroke="#632410" stroke-width="5" stroke-linejoin="round"/>
+              <path d="M362 252l5 10 5 -10l5 10 5 -10l5 10 5 -10l5 10 5 -10l5 10 5 -10l5 10 5 -10l5 10 5 -10l5 10 5 -10l5 10 5 -10l5 10 5 -10l5 10 5 -10l5 10 5 -10l5 10 5 -10l5 10 5 -10" fill="none" stroke="#632410" stroke-width="3.5" stroke-linejoin="round"/>
+              <!-- el logo de chipaadicto estampado en la bolsa -->
+              <image href="img/marca/logo.webp" x="384" y="288" width="96" height="96"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PREPARACIÓN: del freezer al horno ============ -->
+    <!-- Se anima sola al entrar en pantalla (app.js). Sin JS o con "reducir movimiento" se ve el final. -->
+    <section class="prep" id="preparacion" aria-labelledby="prep-titulo">
+      <div class="contenedor">
+        <header class="cabeza">
+          <h2 class="titulo" id="prep-titulo" data-titulo="preparacionTitulo">del freezer a la mesa en <mark>15 minutos</mark></h2>
+        </header>
+        <ol class="prep__pasos">
+          <li class="prep-paso">
+            <span class="prep-paso__num" aria-hidden="true">1</span>
+            <span class="prep-paso__linea" aria-hidden="true"><i></i></span>
+            <div class="prep-paso__caja">
+              <div class="prep-paso__dibujo">
+                <svg viewBox="0 0 200 200" aria-hidden="true">
+                  <defs>
+                    <radialGradient id="prep-brillo" cx="50%" cy="58%" r="62%">
+                      <stop offset="0" stop-color="#FFF6E6"/>
+                      <stop offset=".3" stop-color="#F4B42C"/>
+                      <stop offset=".75" stop-color="#F28C1B"/>
+                      <stop offset="1" stop-color="#F28C1B" stop-opacity=".35"/>
+                    </radialGradient>
+                  </defs>
+                  <ellipse cx="100" cy="182" rx="74" ry="6" fill="#632410" opacity=".16"/>
+                  <!-- patitas y cuerpo -->
+                  <rect x="46" y="166" width="16" height="12" rx="3" fill="#632410"/>
+                  <rect x="138" y="166" width="16" height="12" rx="3" fill="#632410"/>
+                  <rect x="28" y="26" width="144" height="146" rx="18" fill="#FFF6E6" stroke="#632410" stroke-width="5"/>
+                  <path d="M30 70h140" stroke="#632410" stroke-width="4"/>
+                  <!-- luz de encendido -->
+                  <circle class="horno__luz" cx="52" cy="48" r="6" stroke="#632410" stroke-width="3"/>
+                  <rect x="72" y="42" width="34" height="12" rx="6" fill="none" stroke="#632410" stroke-width="3"/>
+                  <!-- marcas de la perilla: mínimo y máximo -->
+                  <circle cx="129" cy="61" r="2.4" fill="#632410"/>
+                  <circle cx="155" cy="61" r="3.4" fill="#F28C1B" stroke="#632410" stroke-width="1.5"/>
+                  <!-- la perilla (gira) -->
+                  <g class="horno__perilla">
+                    <circle cx="142" cy="48" r="12" fill="#F4B42C" stroke="#632410" stroke-width="4"/>
+                    <path d="M142 48v-9" stroke="#632410" stroke-width="4" stroke-linecap="round"/>
+                  </g>
+                  <!-- manija -->
+                  <path d="M66 79h68" stroke="#632410" stroke-width="5" stroke-linecap="round"/>
+                  <!-- la puerta: adentro, apagado -->
+                  <rect x="44" y="88" width="112" height="68" rx="10" fill="#632410"/>
+                  <path d="M56 100l7 5 7-5 7 5 7-5 7 5 7-5 7 5 7-5 7 5 7-5 7 5 6-4" fill="none" stroke="#8A3A1A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                  <!-- …y el brillo cuando se prende -->
+                  <g class="horno__brillo">
+                    <rect x="44" y="88" width="112" height="68" rx="10" fill="url(#prep-brillo)"/>
+                    <path d="M56 100l7 5 7-5 7 5 7-5 7 5 7-5 7 5 7-5 7 5 7-5 7 5 6-4" fill="none" stroke="#FFF6E6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <rect x="44" y="88" width="112" height="68" rx="10" fill="none" stroke="#632410" stroke-width="4"/>
+                  <path d="M56 98a10 10 0 0 1 10-4" fill="none" stroke="#FFF6E6" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+                </svg>
+              </div>
+              <h3 class="prep-paso__titulo" data-texto="paso1">prendé el horno al máximo</h3>
+            </div>
+          </li>
+          <li class="prep-paso">
+            <span class="prep-paso__num" aria-hidden="true">2</span>
+            <span class="prep-paso__linea" aria-hidden="true"><i></i></span>
+            <div class="prep-paso__caja">
+              <div class="prep-paso__dibujo">
+                <svg viewBox="0 0 200 200" aria-hidden="true">
+                  <!-- el timer -->
+                  <rect x="92" y="4" width="16" height="12" rx="3" fill="#632410"/>
+                  <circle cx="100" cy="72" r="58" fill="#FFF6E6" stroke="#632410" stroke-width="4"/>
+                  <circle cx="100" cy="72" r="47" fill="none" stroke="#F4B42C" stroke-width="13"/>
+                  <circle class="timer__anillo" cx="100" cy="72" r="47" fill="none" stroke="#F28C1B" stroke-width="13" pathLength="100" stroke-dasharray="100" stroke-dashoffset="0" transform="rotate(-90 100 72)"/>
+                  <circle cx="100" cy="72" r="40" fill="none" stroke="#632410" stroke-width="3"/>
+                  <text class="timer__tiempo" x="100" y="82" text-anchor="middle">0:00</text>
+                  <!-- la bandeja con tres chipás: arrancan pálidos y se doran -->
+                  <ellipse cx="100" cy="192" rx="70" ry="5" fill="#632410" opacity=".16"/>
+                  <rect x="30" y="172" width="140" height="12" rx="6" fill="#FFF6E6" stroke="#632410" stroke-width="4"/>
+                  <g transform="translate(62 156) scale(.29)"><use href="#bola-base"/><use href="#bola-puntos"/><use class="prep-crudo" href="#bola-cruda"/><use href="#bola-borde"/></g>
+                  <g transform="translate(100 156) scale(.29)"><use href="#bola-base"/><g transform="rotate(130)"><use href="#bola-puntos"/></g><use class="prep-crudo" href="#bola-cruda"/><use href="#bola-borde"/></g>
+                  <g transform="translate(138 156) scale(.29)"><use href="#bola-base"/><g transform="rotate(-100)"><use href="#bola-puntos"/></g><use class="prep-crudo" href="#bola-cruda"/><use href="#bola-borde"/></g>
+                </svg>
+              </div>
+              <h3 class="prep-paso__titulo" data-texto="paso2">metelos 15 minutos</h3>
+            </div>
+          </li>
+          <li class="prep-paso">
+            <span class="prep-paso__num" aria-hidden="true">3</span>
+            <div class="prep-paso__caja">
+              <div class="prep-paso__dibujo">
+                <svg viewBox="0 0 200 200" aria-hidden="true">
+                  <!-- vapor (el mismo del hero, más chico) -->
+                  <g class="prep-vapor" transform="translate(-20.4 -8) scale(.7)" fill="none" stroke="#FFF6E6" stroke-width="8" stroke-linecap="round" opacity=".9">
+                    <path d="M142 116c-10-12 10-22 0-34s10-22 0-34"/>
+                    <path d="M172 106c-10-12 10-22 0-34s10-22 0-34"/>
+                    <path d="M202 116c-10-12 10-22 0-34s10-22 0-34"/>
+                  </g>
+                  <!-- plato -->
+                  <ellipse cx="100" cy="166" rx="78" ry="16" fill="#FFF6E6" stroke="#632410" stroke-width="4"/>
+                  <ellipse cx="100" cy="164" rx="56" ry="9" fill="none" stroke="#632410" stroke-width="2.5" opacity=".25"/>
+                  <!-- chipás dorados (rebotan) -->
+                  <g class="prep-listos">
+                    <g transform="translate(72 140) scale(.46)"><use href="#bola-base"/><use href="#bola-puntos"/><use href="#bola-borde"/></g>
+                    <g transform="translate(128 140) scale(.46)"><use href="#bola-base"/><g transform="rotate(140)"><use href="#bola-puntos"/></g><use href="#bola-borde"/></g>
+                    <g transform="translate(100 108) scale(.46)"><use href="#bola-base"/><g transform="rotate(-70)"><use href="#bola-puntos"/></g><use href="#bola-borde"/></g>
+                  </g>
+                </svg>
+              </div>
+              <h3 class="prep-paso__titulo" data-texto="paso3">¡listo, a comer!</h3>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ LOS DOS PRODUCTOS ============ -->
+    <section class="productos" id="chipa" aria-labelledby="productos-titulo">
+      <div class="contenedor">
+        <header class="cabeza">
+          <h2 class="titulo" id="productos-titulo" data-titulo="productosTitulo"><mark>chipá</mark> y chipalitos</h2>
+        </header>
+        <div class="productos__lista" id="productos-lista"></div>
+      </div>
+    </section>
+
+    <!-- ============ FOTOS (solo si hay fotos en config) ============ -->
+    <section class="fotos" id="fotos" aria-labelledby="fotos-titulo" hidden>
+      <div class="contenedor">
+        <h2 class="titulo" id="fotos-titulo" data-titulo="fotosTitulo">Recién <mark>salidos</mark></h2>
+      </div>
+      <ul class="fotos__lista" id="galeria"></ul>
+    </section>
+
+    <!-- ============ TU PEDIDO ============ -->
+    <section class="pedir" id="pedir" aria-labelledby="pedir-titulo">
+      <div class="contenedor contenedor--angosto">
+        <h2 class="titulo" id="pedir-titulo" data-titulo="pedirTitulo">Tu <mark>pedido</mark></h2>
+        <p class="cabeza__bajada" data-texto="pedirBajada"></p>
+        <p class="muestra-aviso" id="muestra-aviso" hidden>Modo muestra: no se manda nada, solo ves cómo nos llega el pedido.</p>
+
+        <div class="resumen" id="resumen" aria-live="polite">
+          <p class="resumen__vacio" id="res-vacio">Todavía no elegiste nada. Sumá con los botones <b>+</b> de arriba.</p>
+          <ul class="resumen__lineas" id="res-lineas" hidden></ul>
+          <p class="resumen__total" id="res-total-fila" hidden><span>Total</span><b id="res-total">$0</b></p>
+        </div>
+
+        <button class="btn btn--naranja btn--grande btn--ancho pedir__wa" type="button" id="pedir-wa">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg> Pedir por WhatsApp
+        </button>
+        <p class="pedido__pie">El horario, el envío y el pago los arreglamos por WhatsApp.</p>
+      </div>
+    </section>
+
+    <!-- ============ PEDIDOS GRANDES ============ -->
+    <section class="grandes" aria-labelledby="grandes-titulo">
+      <div class="contenedor">
+        <div class="grandes__caja">
+          <h2 class="titulo" id="grandes-titulo" data-titulo="grandesTitulo">¿Evento, cumple u <mark>oficina</mark>?</h2>
+          <p data-texto="grandesTexto">Para cantidades grandes, escribinos y lo armamos.</p>
+          <a class="btn btn--marron btn--grande" data-wa="pedidoGrande" href="https://wa.me/5492915769686" target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#i-wa"/></svg> Consultar por WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="pie">
+    <div class="contenedor pie__in">
+      <img class="pie__sello" src="img/marca/logo.webp" alt="chipaadicto" width="984" height="984" loading="lazy">
+      <p class="pie__lema" data-lema>Hechos con amor</p>
+      <ul class="pie__links">
+        <li><a data-ig href="https://instagram.com/chipaadicto.bb" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg> <span data-ig-usuario>@chipaadicto.bb</span></a></li>
+        <li><a data-wa="consulta" href="https://wa.me/5492915769686" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg> <span data-tel>+54 9 291 576-9686</span></a></li>
+      </ul>
+      <p class="pie__copy">© 2026 chipaadicto</p>
+      <p class="pie__credito"><a data-credito href="https://instagram.com/cono.agency" target="_blank" rel="noopener">Web hecha por Cono</a></p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante: abre Pedí -->
+  <a class="flotante oculto" href="#pedir" aria-label="Ir a tu pedido">
+    <svg aria-hidden="true"><use href="#i-bolsa"/></svg><span id="flotante-txt">Pedir</span>
+  </a>
+
+  <!-- Visor de fotos -->
+  <div class="visor" id="visor" role="dialog" aria-modal="true" aria-label="Foto ampliada" hidden>
+    <button class="visor__x" type="button" aria-label="Cerrar"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+    <button class="visor__nav visor__nav--izq" type="button" aria-label="Foto anterior"><svg aria-hidden="true"><use href="#i-izq"/></svg></button>
+    <figure><img alt=""><figcaption></figcaption></figure>
+    <button class="visor__nav visor__nav--der" type="button" aria-label="Foto siguiente"><svg aria-hidden="true"><use href="#i-der"/></svg></button>
+  </div>
+
+  <script src="config.js?v=20261028b"></script>
+  <script src="js/vendor/gsap.min.js" defer></script>
+  <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="js/app.js?v=20261028b" defer></script>
+  <script src="js/pedido.js?v=20261024j" defer></script>
+</body>
+</html>
