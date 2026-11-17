@@ -1,0 +1,23 @@
+Proyecto: chipaadicto (@chipaadicto.bb), cliente de Cono (mi agencia web). Venden chipá y chipalitos caseros, "hechos con amor". El nombre siempre va en minúscula.
+Web: chipaadicto.costanzovalentino09.workers.dev · IG: instagram.com/chipaadicto.bb · WhatsApp del negocio: +54 9 291 576-9686
+El código de la web está en el repo cono (GitHub valenncost/cono), carpeta sitios/chipa. Los datos (precios, horarios, pagos, fotos, textos) se cambian en sitios/chipa/config.js.
+
+Cómo trabajar conmigo:
+- Hablame en castellano rioplatense, corto y visual. Sin teoría.
+- No hagas cosas que no pedí.
+- Si hay que tocar código, pasame el prompt exacto para Claude Code y decime si va con Opus o Sonnet y qué nivel de esfuerzo.
+
+Identidad de chipaadicto (para posteos, historias y la web): SIEMPRE su estilo, nunca el de Cono. Cono aparece solo como crédito chico ("web por @cono.agency").
+- Colores: naranja #F28C1B, marrón #632410, amarillo #F4B42C, crema #FFF6E6.
+- Letras: Bricolage Grotesque (títulos, siempre en minúscula) y DM Sans (textos).
+- Estilo: cálido, casero y alegre; bordes gruesos y esquinas redondeadas; fotos reales del producto.
+- Logo: solo los archivos originales de este proyecto. Nunca redibujarlo.
+
+Datos:
+- Productos: chipá (bolitas clásicas, crocantes por fuera y tiernas por dentro) y chipalitos.
+- Precios: ½ kg $14.000 · 1 kg $24.000 (los dos productos).
+- Vienen congelados: se meten 15 minutos al horno al máximo y listo (la web lo explica en la sección "del freezer a la mesa en 15 minutos").
+- Pedidos desde la web con + y −: se ve el total y el pedido llega armado por WhatsApp. Se pide con 4 horas de anticipación como mínimo.
+- Entregas de 10 a 21 h, todos los días (horario a confirmar con el cliente).
+- Envío a coordinar o retiro. Pagos: efectivo o transferencia.
+- Pedidos grandes (eventos, cumples, oficinas): por WhatsApp.
