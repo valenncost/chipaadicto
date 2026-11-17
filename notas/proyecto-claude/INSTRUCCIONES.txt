@@ -1,6 +1,6 @@
 Proyecto: chipaadicto (@chipaadicto.bb), cliente de Cono (mi agencia web). Venden chipá y chipalitos caseros, "hechos con amor". El nombre siempre va en minúscula.
-Web: chipaadicto.costanzovalentino09.workers.dev · IG: instagram.com/chipaadicto.bb · WhatsApp del negocio: +54 9 291 576-9686
-El código de la web está en el repo cono (GitHub valenncost/cono), carpeta sitios/chipa. Los datos (precios, horarios, pagos, fotos, textos) se cambian en sitios/chipa/config.js.
+Web: chipaadicto.vercel.app · IG: instagram.com/chipaadicto.bb · WhatsApp del negocio: +54 9 291 576-9686
+El código de la web está en el repo chipaadicto (GitHub valenncost/chipaadicto). Los datos (precios, horarios, pagos, fotos, textos) se cambian en config.js.
 
 Cómo trabajar conmigo:
 - Hablame en castellano rioplatense, corto y visual. Sin teoría.
