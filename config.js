@@ -36,13 +36,6 @@ window.CONFIG = {
       descripcion: "Las bolitas clásicas. Crocantes por fuera, tiernas por dentro.",
       foto: "img/fotos/chipa-canasta.webp",   // foto de la tarjeta. Vacío = dibujo
       precios: { medio: 14000, kilo: 24000 }
-    },
-    {
-      id: "chipalitos",                       // no cambiar (lo usa la web por dentro)
-      nombre: "Chipalitos",
-      descripcion: "",                        // vacío = sin descripción
-      foto: "img/fotos/chipalitos-tabla.webp", // foto de la tarjeta. Vacío = dibujo
-      precios: { medio: 14000, kilo: 24000 }
     }
   ],
 
@@ -86,14 +79,14 @@ window.CONFIG = {
      La palabra entre asteriscos (*así*) es la palabra clave: va en otro tono.  */
   textos: {
     heroTitulo: "*Chipá* hechos con amor.",
-    heroBajada: "Chipá y chipalitos.",
+    heroBajada: "Chipá casero, por kilo.",
     heroCongelados: "Vienen congelados · 15 min al horno y listo",   // el cartelito de abajo: al tocarlo baja a "preparación"
     // Sección "preparación" (la que está abajo del hero): el título y los 3 pasos
     preparacionTitulo: "del freezer a la mesa en *15 minutos*",
     paso1: "prendé el horno al máximo",
     paso2: "metelos 15 minutos",
     paso3: "¡listo, a comer!",
-    productosTitulo: "*Chipá* y chipalitos",
+    productosTitulo: "*Chipá* por kilo",
     fotosTitulo: "Recién *salidos*",
     pedirTitulo: "Tu *pedido*",
     pedirBajada: "Elegí cuánto querés con los botones + y mandalo por WhatsApp.",
@@ -113,11 +106,7 @@ window.CONFIG = {
      "alt" es la descripción para quien no ve la foto (y para Google).
      Si la lista queda vacía ( fotos: [] ), la sección de fotos no aparece.  */
   heroFoto: "",
-  fotos: [
-    { src: "img/fotos/chipa-canasta.webp", alt: "Chipás recién horneados en una panera" },
-    { src: "img/fotos/chipalitos-tabla.webp", alt: "Chipalitos recién horneados sobre una tabla, con el mate" },
-    { src: "img/fotos/chipalitos-bandeja.webp", alt: "Bandeja llena de chipalitos largos" }
-  ],
+  fotos: [],
 
   /* ---------- CRÉDITO DE LA WEB ---------- */
   creditoUrl: "https://instagram.com/cono.agency"

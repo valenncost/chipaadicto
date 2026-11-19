@@ -42,30 +42,14 @@
   const desde = Math.min.apply(null, todosLosPrecios);
   $$("[data-desde]").forEach((el) => { el.textContent = plata(desde); });
 
-  /* ---------------------------------------------- los dos productos */
+  /* ---------------------------------------------- los productos */
   // Dibujos planos con el mismo chipá del hero (#bola)
   // Un chipá de verdad (foto recortada); r lo gira un poquito para que no sean todos iguales
   const usar = (x, y, s, r) => `<g transform="translate(${x} ${y}) scale(${s}) rotate(${((r % 20) + 20) % 20 - 10})"><image filter="url(#sombra-chipa)" href="img/chipa-foto.webp" x="-82" y="-90" width="164" height="156"/></g>`;
-  // Un palito: largo y fino, dorado, con puntitos tostados y borde marrón
-  const palito = (x, y, r, i) => {
-    const pts = [-92, -60, -30, 4, 36, 70, 96].map((px, k) => `<ellipse cx="${px + (k * 7 + i * 5) % 9 - 4}" cy="${(k + i) % 3 - 1.5}" rx="${4 + (k + i) % 3}" ry="2.6" fill="#F28C1B"/>`).join("");
-    return `<g transform="translate(${x} ${y}) rotate(${r})">
-      <rect x="-120" y="-12" width="240" height="24" rx="12" fill="#F28C1B"/>
-      <rect x="-118" y="-12" width="234" height="19" rx="9.5" fill="#F4B42C"/>
-      ${pts}
-      <path d="M-100 -6h70" stroke="#FFF6E6" stroke-width="4" stroke-linecap="round" opacity=".75"/>
-      <rect x="-120" y="-12" width="240" height="24" rx="12" fill="none" stroke="#632410" stroke-width="3.5"/>
-    </g>`;
-  };
   const DIBUJOS = {
     chipa: `<svg viewBox="0 0 320 210" aria-hidden="true">
         <ellipse cx="160" cy="196" rx="120" ry="9" fill="#632410" opacity=".16"/>
         ${usar(102, 150, .74, 30)}${usar(218, 150, .74, -100)}${usar(160, 90, .74, 160)}
-      </svg>`,
-    // Chipalitos: palitos tipo grisín, apilados
-    chipalitos: `<svg viewBox="0 0 320 210" aria-hidden="true">
-        <ellipse cx="160" cy="196" rx="124" ry="9" fill="#632410" opacity=".16"/>
-        ${[[160, 176, -4], [156, 150, 6], [164, 124, -8], [158, 98, 3], [162, 72, -12]].map(([x, y, r], i) => palito(x, y, r, i)).join("")}
       </svg>`
   };
   const tamanos = C.tamanos || {};

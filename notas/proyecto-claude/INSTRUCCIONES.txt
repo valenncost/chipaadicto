@@ -1,4 +1,4 @@
-Proyecto: chipaadicto (@chipaadicto.bb), cliente de Cono (mi agencia web). Venden chipá y chipalitos caseros, "hechos con amor". El nombre siempre va en minúscula.
+Proyecto: chipaadicto (@chipaadicto.bb), cliente de Cono (mi agencia web). Venden chipá casero, "hechos con amor". El nombre siempre va en minúscula.
 Web: chipaadicto.vercel.app · IG: instagram.com/chipaadicto.bb · WhatsApp del negocio: +54 9 291 576-9686
 El código de la web está en el repo chipaadicto (GitHub valenncost/chipaadicto). Los datos (precios, horarios, pagos, fotos, textos) se cambian en config.js.
 
@@ -14,8 +14,8 @@ Identidad de chipaadicto (para posteos, historias y la web): SIEMPRE su estilo, 
 - Logo: solo los archivos originales de este proyecto. Nunca redibujarlo.
 
 Datos:
-- Productos: chipá (bolitas clásicas, crocantes por fuera y tiernas por dentro) y chipalitos.
-- Precios: ½ kg $14.000 · 1 kg $24.000 (los dos productos).
+- Producto: chipá (bolitas clásicas, crocantes por fuera y tiernas por dentro). Chipalitos no se venden: no los nombres ni uses sus fotos.
+- Precios: ½ kg $14.000 · 1 kg $24.000.
 - Vienen congelados: se meten 15 minutos al horno al máximo y listo (la web lo explica en la sección "del freezer a la mesa en 15 minutos").
 - Pedidos desde la web con + y −: se ve el total y el pedido llega armado por WhatsApp. Se pide con 4 horas de anticipación como mínimo.
 - Entregas de 10 a 21 h, todos los días (horario a confirmar con el cliente).

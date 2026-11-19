@@ -546,6 +546,18 @@ button { cursor: pointer; }
   letter-spacing: -0.01em;
 }
 .producto .btn { margin-top: auto; }
+/* Un solo producto: en pantallas anchas la tarjeta ocupa todo el ancho, foto a la izquierda */
+@media (min-width: 820px) {
+  .producto:only-child { grid-column: 1 / -1; flex-direction: row; }
+  .producto:only-child .producto__dibujo {
+    flex: 0 0 52%;
+    aspect-ratio: auto;
+    min-height: 420px;
+    border-bottom: 0;
+    border-right: var(--borde) solid var(--marron);
+  }
+  .producto:only-child .producto__cuerpo { justify-content: center; }
+}
 
 /* ---------------------------------------------- qué lleva */
 .lleva {
