@@ -59,11 +59,12 @@ window.CONFIG = {
 
   /* ---------- ENVÍOS Y RETIRO ---------- */
   envios: {
-    costoEnvio: null,       // costo del envío. null = se muestra "a coordinar". Ejemplo: 2500
+    costoEnvio: null,       // costo del envío. null = "a coordinar". Con un número (ej: 2500) se suma al total
     zonaRetiro: ""          // dónde se retira. Si queda vacío, se muestra "Te pasamos la dirección por WhatsApp"
   },
 
-  /* ---------- FORMAS DE PAGO ---------- */
+  /* ---------- FORMAS DE PAGO ----------
+     Son los botones para elegir cómo pagar en el pedido. Podés sumar o sacar.  */
   pagos: ["Efectivo", "Transferencia"],
 
   /* ---------- MENSAJES DE WHATSAPP ----------
@@ -89,7 +90,7 @@ window.CONFIG = {
     productosTitulo: "*Chipá* por kilo",
     fotosTitulo: "Recién *salidos*",
     pedirTitulo: "Tu *pedido*",
-    pedirBajada: "Elegí cuánto querés con los botones + y mandalo por WhatsApp.",
+    pedirBajada: "Elegí cuánto querés con los botones +, si va con envío o retiro y cómo pagás. Lo mandás por WhatsApp.",
     grandesTitulo: "¿Evento, cumple u *oficina*?",
     grandesTexto: "Para cantidades grandes, escribinos y lo armamos."
   },

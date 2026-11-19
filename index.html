@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/estilos.css?v=20261119a">
+  <link rel="stylesheet" href="css/estilos.css?v=20261119b">
 
   <script type="application/ld+json" id="datos-estructurados">
   {
@@ -368,10 +368,13 @@
           <p class="resumen__total" id="res-total-fila" hidden><span>Total</span><b id="res-total">$0</b></p>
         </div>
 
+        <!-- Envío o retiro y forma de pago: lo arma pedido.js con los datos de config.js -->
+        <div class="elegir" id="elegir"></div>
+
         <button class="btn btn--naranja btn--grande btn--ancho pedir__wa" type="button" id="pedir-wa">
           <svg aria-hidden="true"><use href="#i-wa"/></svg> Pedir por WhatsApp
         </button>
-        <p class="pedido__pie">El horario, el envío y el pago los arreglamos por WhatsApp.</p>
+        <p class="pedido__pie">El día y la hora los arreglamos por WhatsApp.</p>
       </div>
     </section>
 
@@ -416,10 +419,10 @@
     <button class="visor__nav visor__nav--der" type="button" aria-label="Foto siguiente"><svg aria-hidden="true"><use href="#i-der"/></svg></button>
   </div>
 
-  <script src="config.js?v=20261119a"></script>
+  <script src="config.js?v=20261119b"></script>
   <script src="js/vendor/gsap.min.js" defer></script>
   <script src="js/vendor/ScrollTrigger.min.js" defer></script>
   <script src="js/app.js?v=20261119a" defer></script>
-  <script src="js/pedido.js?v=20261024j" defer></script>
+  <script src="js/pedido.js?v=20261119b" defer></script>
 </body>
 </html>

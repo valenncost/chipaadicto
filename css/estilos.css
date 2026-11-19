@@ -1087,5 +1087,21 @@ button { cursor: pointer; }
 .resumen__vacio { font-size: 1.0625rem; }
 .resumen__vacio--aviso { animation: avisar .5s ease; }
 @keyframes avisar { 0%, 100% { transform: none; } 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
-.pedir__wa { margin-top: 20px; }
+.pedir__wa { margin-top: 28px; }
+
+/* Envío o retiro y forma de pago (abajo del resumen) */
+.elegir { display: grid; gap: 24px; margin-top: 28px; }
+.elegir fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
+.elegir legend {
+  margin-bottom: 10px;
+  padding: 0;
+  font-family: var(--titulos);
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+.elegir .opcion { flex: 1 1 140px; }
+.elegir .opcion span { min-height: 48px; text-align: center; }
+.elegir__nota { margin-top: 10px; font-size: .9375rem; opacity: .8; }
+.elegir .error { margin-top: 10px; }
+.elegir--falta .opciones { animation: avisar .5s ease; }
 .pedir .pedido__pie { margin-top: 14px; }
